@@ -1,0 +1,38 @@
+# Development files
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Documentation (keep README)
+CLAUDE.md
+CHANGELOG.md
+
+# Test files
+test/
+tests/
+*.test.js
+*.spec.js
+coverage/
+
+# Build tools
+.eslintrc*
+.prettierrc*
+tsconfig.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary
+*.tmp
+*.temp
+
+# Development assets
+ascii_converter.py
+ascii_output/
+zodiac/
